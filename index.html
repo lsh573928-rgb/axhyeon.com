@@ -8,9 +8,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="axhyeon.com">
 <meta property="og:title" content="이수현 | 현장에서 만드는 공공 AX">
-<meta property="og:description" content="토목AX 개발자 · 행정안전부 AI 챔피언 블루·그린. 강의 질문은 언제든 여기로.">
+<meta property="og:description" content="직접 만든 AI로 강의하는 현직 공무원 · 행정안전부 AI 챔피언 블루·그린 · 강의 문의와 질문은 여기로">
 <meta property="og:url" content="https://axhyeon.com/">
-<meta property="og:image" content="https://axhyeon.com/img/demo.jpg">
+<meta property="og:image" content="https://axhyeon.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="이수현 — 현장을 아는 공무원이, AI로 일하는 방식을 바꿉니다">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이수현 | 현장에서 만드는 공공 AX">
+<meta name="twitter:description" content="직접 만든 AI로 강의하는 현직 공무원 · 행정안전부 AI 챔피언 블루·그린">
+<meta name="twitter:image" content="https://axhyeon.com/img/og.jpg">
 <link rel="icon" href="img/logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">
@@ -291,6 +299,50 @@ footer b{color:#e2e8f0}
   .cbox .mail{font-size:19px}
   .btn{min-height:48px}
 }
+
+/* 폰 2차 (2026. 12. 9.): 첫 화면 한 장, 옆으로 밀기, 맨 위로 */
+.home,.totop{display:none}
+@media (max-width:700px){
+  nav a.home{display:inline-block}
+  /* 첫 화면: 제목 → 사진 → 버튼이 폰 한 화면에 딱 */
+  .hero{padding:0 0 40px}
+  .hero .wrap{display:flex;flex-direction:column}
+  .hero-grid,.hero-grid>div:first-child{display:contents}
+  .hero h1{order:1;font-size:29px;margin-top:22px}
+  .hero .tag2{order:2;font-size:17px;margin-top:6px}
+  .pcard{order:3;aspect-ratio:auto;height:var(--ph,52svh);margin-top:16px}
+  .pcard .meta{padding:50px 18px 14px}
+  .pcard .nm{font-size:23px}
+  .hero-btns{order:4;margin-top:12px}
+  .hero blockquote{order:5;margin-top:34px}
+  .hero .note{order:6}
+  .hero-grid>div:last-child{order:7;margin-top:20px}
+  .hero .wrap>.sublabel,.hero .wrap>.hpress,.hero .wrap>.center,.hero .wrap>.orgs,.hero .wrap>.hstats,.hero .wrap>.swipehint{order:8}
+  .cred{padding:12px 14px}.cred .ic{width:34px;height:34px;font-size:16px}
+  .cred b{font-size:14.5px}.cred span{font-size:12.5px}
+  .hstats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .hs{padding:12px 8px;text-align:center}.hs b{font-size:21px}.hs span{font-size:11.5px;line-height:1.4;display:block}
+  /* 세로로 길게 쌓이던 칸은 옆으로 밀어 보기 */
+  .hpress,.courses,.ptopics,.shots,.net{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-left:-18px;margin-right:-18px;padding:0 18px 10px;scrollbar-width:none}
+  .hpress::-webkit-scrollbar,.courses::-webkit-scrollbar,.ptopics::-webkit-scrollbar,.shots::-webkit-scrollbar,.net::-webkit-scrollbar{display:none}
+  .hpress>*,.courses>*,.ptopics>*,.shots>*,.net>*{flex:0 0 84%;scroll-snap-align:center}
+  .hpress>*{flex-basis:70%}
+  .swipehint{display:block;font-size:12.5px;color:var(--dim);text-align:right;margin:-2px 0 8px}
+  /* 업무 사례: 두 칸씩 */
+  .cases{grid-template-columns:1fr 1fr !important;gap:10px}
+  .case{display:block;padding:14px}
+  .case .ic{width:32px;height:32px;font-size:16px;margin-bottom:8px}
+  .case b{font-size:15px}.case span{font-size:13px;line-height:1.5;display:block}
+  .why{gap:12px}.why>div{padding:20px}
+  /* 글줄: 조금 작게, 줄 간격 정리 */
+  .head p,.course p,.story p,.why p,.why li,.net p,.ptopic p{font-size:14.5px;line-height:1.6}
+  h2{font-size:24px}
+  /* 맨 위로 */
+  .totop{display:grid;place-items:center;position:fixed;right:14px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s}
+  .totop.on{opacity:.92;pointer-events:auto}
+  nav a.now{background:rgba(245,197,24,.18);color:#fff}
+}
+@media (min-width:701px){.swipehint{display:none}}
 </style>
 </head>
 <body>
@@ -299,6 +351,7 @@ footer b{color:#e2e8f0}
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/logo.png" alt=""><span><b>이수현</b><small>CIVIL AX · AXHYEON</small></span></a>
     <nav>
+      <a class="home" href="#top">🏠 처음</a>
       <a href="#education">교육 안내</a>
       <a href="#cases">업무 사례</a>
       <a href="#profile">이력</a>
@@ -346,6 +399,7 @@ footer b{color:#e2e8f0}
     </div>
 
     <div class="sublabel">AI 챔피언 · 토목AX 언론보도</div>
+    <div class="swipehint">옆으로 밀어 보세요 →</div>
     <div class="hpress">
       <a class="hp" href="https://www.kyongbuk.co.kr/news/articleView.html?idxno=4088932" target="_blank" rel="noopener"><div class="im"><img src="img/press.jpg" alt="경북일보 기사 화면"></div><div class="mt"><b>경북일보</b> · 2026. 10. 29. · 기사 원문 →<span>상주 공무원이 만든 ‘토목AX’…AI로 설계업무 줄인다</span><em>© 경북일보</em></div></a>
       <a class="hp" href="https://www.kbmaeil.com/article/20261029500312" target="_blank" rel="noopener"><div class="im"><img src="img/press_kbmaeil.jpg" alt="경북매일 기사 화면"></div><div class="mt"><b>경북매일</b> · 2026. 10. 29. · 기사 원문 →<span>상주시 이수현 주무관, 행안부 AI챔피언 블루 등급 획득</span><em>© 경북매일</em></div></a>
@@ -371,6 +425,7 @@ footer b{color:#e2e8f0}
 <section id="education">
   <div class="wrap">
     <div class="head"><div class="kicker">EDUCATION</div><h2>현장 공무원이 가르치는,<br>모든 공무원을 위한 AI</h2><p>직접 만들고 실제 업무에 써 본 것만 이야기합니다. 잘 되는 것과 아직 안 되는 것을 같이 보여 드립니다.</p></div>
+    <div class="swipehint">옆으로 밀어 보세요 →</div>
     <div class="courses" style="grid-template-columns:repeat(2,1fr)">
       <div class="course dark">
         <div class="no">01 · 공무원 누구나</div>
@@ -416,6 +471,7 @@ footer b{color:#e2e8f0}
       <div class="case"><div class="ic">💬</div><b>말로 고치기</b><span>바꾸고 싶은 곳을 말로 하면 다시 계산합니다</span></div>
       <div class="case"><div class="ic">✅</div><b>자동 검사 5,497개</b><span>고칠 때마다 전부 다시 돌려, 같은 입력이면 늘 같은 결과</span></div>
     </div>
+    <div class="swipehint">옆으로 밀어 보세요 →</div>
     <div class="shots">
       <figure><img src="img/rtk.jpg" alt="GPS RTK 좌표 파일을 올리는 화면"><figcaption>① 측량 좌표 파일 올리기</figcaption></figure>
       <figure><img src="img/drawing.jpg" alt="종평면도와 횡단면도 화면"><figcaption>② 종평면도와 횡단면도</figcaption></figure>
@@ -496,6 +552,7 @@ footer b{color:#e2e8f0}
       <div class="pstat"><b>23</b><span>보도한 매체 (방송 1곳)</span></div>
       <div class="pstat"><b>26.12</b><span>최근 보도</span></div>
     </div>
+    <div class="swipehint">옆으로 밀어 보세요 →</div>
     <div class="ptopics">
       <a class="ptopic" href="https://www.kyongbuk.co.kr/news/articleView.html?idxno=4088932" target="_blank" rel="noopener">
         <img src="img/press.jpg" alt="경북일보 기사 화면">
@@ -592,6 +649,7 @@ footer b{color:#e2e8f0}
 <section class="gray" id="together">
   <div class="wrap">
     <div class="head"><div class="kicker">TOGETHER</div><h2>혼자 하지 않아도 됩니다</h2><p>물어볼 곳이 있으면, 시작이 쉬워집니다.</p></div>
+    <div class="swipehint">옆으로 밀어 보세요 →</div>
     <div class="net">
       <div><div class="no">제가 운영합니다</div><h3>공공 AI챔피언 네트워크</h3><p>AI 챔피언 그린 동기들끼리 시작한 모임으로, 지금은 70여 명이 함께합니다. 격주로 2~3시간씩 회의하고, 온라인 모임도 두 번 열었습니다.</p>
         <a href="https://open.kakao.com/o/gEtPnXOi" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;margin-top:14px;padding:12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:inherit">
@@ -751,6 +809,37 @@ $('#qform').addEventListener('submit', async e => {
     msg.className = 'msg err'; msg.textContent = '보내지 못했습니다. 잠시 뒤 다시 해 보시거나 메일로 보내 주세요.';
   } finally { btn.disabled = false; }
 });
+</script>
+
+<button class="totop" id="totop" type="button" aria-label="맨 위로" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+(function(){
+  const mq=matchMedia('(max-width:700px)');
+  // 첫 화면 사진 높이: 버튼까지 폰 한 화면에 들어오게
+  function fit(){
+    const pc=document.querySelector('.pcard'), bt=document.querySelector('.hero-btns');
+    if(!pc) return;
+    if(!mq.matches){pc.style.removeProperty('--ph');return;}
+    pc.style.setProperty('--ph','300px');
+    const top=pc.getBoundingClientRect().top+scrollY, hb=bt.offsetHeight+12+14;
+    const h=Math.max(220,Math.min(520,innerHeight-top-hb));
+    pc.style.setProperty('--ph',h+'px');
+  }
+  fit(); addEventListener('resize',fit); addEventListener('orientationchange',()=>setTimeout(fit,300));
+  if(document.fonts) document.fonts.ready.then(fit);
+  // 지금 보는 칸을 메뉴에 표시 + 맨 위로 단추
+  const links=[...document.querySelectorAll('nav a[href^="#"]')].filter(a=>a.getAttribute('href')!=='#top'&&!a.classList.contains('cta'));
+  const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const tt=document.getElementById('totop'); let last=null;
+  function spy(){
+    tt.classList.toggle('on',scrollY>innerHeight*0.8);
+    let cur=null; for(const s of secs){ if(s.getBoundingClientRect().top<140) cur=s; }
+    if(cur===last) return; last=cur;
+    links.forEach(a=>{const on=cur&&a.getAttribute('href')==='#'+cur.id; a.classList.toggle('now',on);
+      if(on&&mq.matches){const nav=a.parentNode; nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}});
+  }
+  addEventListener('scroll',spy,{passive:true}); spy();
+})();
 </script>
 </body>
 </html>
