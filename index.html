@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="axhyeon.com">
 <meta property="og:title" content="이수현 | 현장에서 만드는 공공 AX">
-<meta property="og:description" content="토목AX 개발자 · 행정안전부 AI 챔피언 블루. 강의 질문은 언제든 여기로.">
+<meta property="og:description" content="토목AX 개발자 · 행정안전부 AI 챔피언 블루·그린. 강의 질문은 언제든 여기로.">
 <meta property="og:url" content="https://axhyeon.com/">
 <meta property="og:image" content="https://axhyeon.com/img/demo.jpg">
 <link rel="icon" href="img/logo.png">
@@ -250,6 +250,47 @@ footer b{color:#e2e8f0}
   .qrf{display:none}
   .row,.cbox .btns,.cbox .ck{grid-template-columns:1fr}
 }
+/* 휴대폰에서 보기 편하게 (2026. 12. 9.) */
+@media (max-width:700px){
+  html{scroll-padding-top:108px}
+  .wrap{padding:0 18px}
+  /* 메뉴: 머리줄 아래 한 줄로, 옆으로 밀어서 */
+  header .wrap{flex-wrap:wrap;height:auto;padding-top:9px;gap:0}
+  .brand{height:44px}
+  nav{order:3;width:calc(100% + 36px);margin:4px -18px 0;padding:0 14px 9px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a,nav a:not(.cta){display:inline-block;white-space:nowrap;font-size:14px;padding:7px 12px}
+  nav a.pill{margin-left:4px}
+  header .wrap{position:relative}
+  nav a.cta{position:absolute;right:18px;top:11px;margin:0;padding:9px 16px}
+  .hero{padding:32px 0 44px}
+  .hero blockquote{font-size:15.5px}
+  .hero-grid{margin-top:24px;gap:20px}
+  .pcard{max-width:none;aspect-ratio:1/1}
+  .pcard img{object-position:50% 18%}
+  .hero-btns .btn{flex:1;justify-content:center}
+  .hs{padding:14px}.hs b{font-size:25px}
+  section,.contact{padding:52px 0}
+  .head{margin-bottom:26px}
+  .courses{grid-template-columns:1fr !important}
+  .course{padding:22px}
+  /* 업무 사례: 그림은 왼쪽, 글은 오른쪽으로 짧게 */
+  .case{display:grid;grid-template-columns:40px 1fr;gap:2px 14px;padding:16px 18px;align-items:start}
+  .case .ic{grid-row:span 2;margin:0}
+  .case b{margin:0}
+  .story{padding:18px;gap:18px}
+  .story img{aspect-ratio:16/10}
+  .story blockquote{font-size:18.5px}
+  .box{padding:20px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0 -18px 22px;padding:0 18px 4px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{white-space:nowrap;flex:none}
+  /* 아이폰은 16px보다 작은 칸을 누르면 화면을 확대해 버림 */
+  input[type=text],input[type=email],textarea{font-size:16px}
+  .cbox{padding:22px 18px}
+  .cbox .mail{font-size:19px}
+  .btn{min-height:48px}
+}
 </style>
 </head>
 <body>
@@ -295,7 +336,7 @@ footer b{color:#e2e8f0}
       </div>
       <div>
         <div class="creds">
-          <div class="cred"><div class="ic">🏅</div><div><b>행정안전부 AI 챔피언 그린(2026. 8.)·블루(2026. 9.) 인증</b><span>AI 서비스를 직접 개발·구현하는 역량 인증 · 상주시 두 번째 블루</span></div></div>
+          <div class="cred"><div class="ic">🏅</div><div><b>행정안전부 AI 챔피언 그린(2026. 8.)·블루(2026. 9.) 인증</b><span>AI 서비스를 직접 개발·구현하는 역량 인증</span></div></div>
           <div class="cred"><div class="ic">🦺</div><div><b>상주시 토목직 10년 차 · 현직 공무원</b><span>소규모 공사 설계·감독, 용역 설계 검토 — 시공부터 하자 보수까지</span></div></div>
           <div class="cred"><div class="ic">🛠️</div><div><b>설계 자동화 「토목AX」 직접 개발</b><span>측량값 한 번 넣으면 도면·수량산출서·내역서까지 · 올해 실제 설계 업무에 적용</span></div></div>
           <div class="cred"><div class="ic">🎤</div><div><b>국가인공지능전략위원회 × 공공AX네트워크 언컨퍼런스 발표(12. 18. 예정)</b><span>77개 주제 가운데 18건 안에 뽑힘</span></div></div>
@@ -400,7 +441,7 @@ footer b{color:#e2e8f0}
     <div class="pstats" style="margin:0 auto 30px;max-width:760px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
       <div class="pstat"><b>10년 차</b><span>토목 현장 (2017~)</span></div>
       <div class="pstat"><b>68명</b><span>상주시 간부 공무원 대상 AI 특강</span></div>
-      <div class="pstat"><b>블루</b><span>AI 챔피언 · 상주시 두 번째</span></div>
+      <div class="pstat"><b>블루·그린</b><span>행정안전부 AI 챔피언 인증</span></div>
       <div class="pstat"><b>23건</b><span>언론 보도 (방송 포함)</span></div>
     </div>
     <div class="tabs" role="tablist">
