@@ -144,6 +144,13 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.03em;line-hei
 .shots figure{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .shots figcaption{font-size:13.5px;color:var(--ink2);padding:10px 12px}
 .foot{font-size:12.5px;color:var(--dim);margin-top:14px;text-align:center}
+.tool{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;max-width:960px;margin:28px auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.tool img{border-radius:12px;border:1px solid var(--line);width:100%}
+.tool .kick{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.02em}
+.tool b{display:flex;align-items:center;gap:10px;font-size:18px;margin:6px 0 8px}
+.tool b .ic{width:36px;height:36px;border-radius:10px;background:#fff7d6;display:grid;place-items:center;font-size:17px;flex:0 0 auto}
+.tool p{font-size:14.5px;color:var(--ink2);margin-bottom:10px}
+.tool small{display:block;font-size:12.5px;color:var(--dim)}
 
 /* 프로필 탭 */
 .tabs{display:flex;gap:8px;justify-content:center;margin-bottom:26px;flex-wrap:wrap}
@@ -333,6 +340,7 @@ footer b{color:#e2e8f0}
   .case{display:block;padding:14px}
   .case .ic{width:32px;height:32px;font-size:16px;margin-bottom:8px}
   .case b{font-size:15px}.case span{font-size:13px;line-height:1.5;display:block}
+  .tool{grid-template-columns:1fr;gap:14px;padding:14px}.tool b{font-size:16px}.tool p{font-size:14px;line-height:1.6}
   .why{gap:12px}.why>div{padding:20px}
   /* 글줄: 조금 작게, 줄 간격 정리 */
   .head p,.course p,.story p,.why p,.why li,.net p,.ptopic p{font-size:14.5px;line-height:1.6}
@@ -478,6 +486,15 @@ footer b{color:#e2e8f0}
       <figure><img src="img/qty.jpg" alt="엑셀 수량산출서 화면"><figcaption>③ 평소 보던 모양의 수량산출서</figcaption></figure>
     </div>
     <p class="foot">대상: 총공사비 3천만 원 이하 소규모 공사 7종 · 기계 시간은 확정 사례 5건으로 잰 값(2026. 10. 25.) · 자동 검사 수는 2026. 11. 10. 기준 · 안정검토와 수리계산은 아직 참고용이며, 판단은 사람이 합니다.</p>
+    <div class="tool">
+      <img src="img/guide.jpg" alt="상주시 업무길잡이 첫 화면 — 업무나 공문 제목을 적는 검색창">
+      <div>
+        <div class="kick">설계 밖에서도 · 2026. 12.</div>
+        <b><span class="ic">🧭</span>상주시 업무길잡이</b>
+        <p>공문을 받을 때마다 직원검색을 몇 번씩 뒤져 담당자를 찾던 일을 줄이려고 만들었습니다. 업무나 공문 제목을 적으면 담당부서·담당자와 읍면동별 담당자를 1순위부터 찾아 줍니다.</p>
+        <small>상주시 직원 1,451명의 담당업무 기준(2026. 12. 14.) · 파일 하나로 인터넷 연결 없이 열림 · 시험 검색 89건 오류 0건</small>
+      </div>
+    </div>
     <div class="story">
       <img src="img/podae.jpg" alt="직접 사다 쓴 포대 아스콘">
       <div>
