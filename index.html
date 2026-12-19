@@ -90,6 +90,12 @@ nav a.cta:hover{background:var(--amber2)}
 .hp .mt b{color:#fff;font-size:14px}
 .hp .mt span{display:block;color:#e2e8f0;font-size:13.5px;margin-top:4px;font-weight:500}
 .hp .mt em{display:block;font-style:normal;font-size:11.5px;color:#64748b;margin-top:4px}
+.award{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--navy2);border:1px solid var(--line-d);border-radius:16px;overflow:hidden;align-items:center}
+.award img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.award .cap{padding:20px 24px;font-size:14px;color:#94a3b8;line-height:1.65}
+.award .cap b{color:#fff;font-size:18px}
+.award .cap span{display:block;margin-top:6px}
+.award .cap .t{color:#e2e8f0;font-size:15.5px;font-weight:600}
 .center{text-align:center}
 .mt20{margin-top:20px}
 .orgs{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:#e2e8f0;font-weight:600}
@@ -257,6 +263,7 @@ footer b{color:#e2e8f0}
   .hero-grid{grid-template-columns:1fr}
   .pcard{max-width:340px}
   .hpress{grid-template-columns:1fr 1fr}
+  .award{grid-template-columns:1fr}
   .hstats{grid-template-columns:repeat(2,1fr)}
   .courses,.cases,.shots,.why,.ptopics,.qna,.net{grid-template-columns:1fr}
   .story{grid-template-columns:1fr}
@@ -324,7 +331,7 @@ footer b{color:#e2e8f0}
   .hero blockquote{order:5;margin-top:34px}
   .hero .note{order:6}
   .hero-grid>div:last-child{order:7;margin-top:20px}
-  .hero .wrap>.sublabel,.hero .wrap>.hpress,.hero .wrap>.center,.hero .wrap>.orgs,.hero .wrap>.hstats,.hero .wrap>.swipehint{order:8}
+  .hero .wrap>.sublabel,.hero .wrap>.hpress,.hero .wrap>.center,.hero .wrap>.orgs,.hero .wrap>.hstats,.hero .wrap>.swipehint,.hero .wrap>.award{order:8}
   .cred{padding:12px 14px}.cred .ic{width:34px;height:34px;font-size:16px}
   .cred b{font-size:14.5px}.cred span{font-size:12.5px}
   .hstats{grid-template-columns:repeat(3,1fr);gap:8px}
@@ -397,13 +404,19 @@ footer b{color:#e2e8f0}
       </div>
       <div>
         <div class="creds">
+          <div class="cred"><div class="ic">🏆</div><div><b>2026 공공AX 언컨퍼런스 최우수상(2026. 12. 18.)</b><span>국가인공지능전략위원회 × 공공AX네트워크 · 토목 현장의 AI 전환 경험 발표</span></div></div>
           <div class="cred"><div class="ic">🏅</div><div><b>행정안전부 AI 챔피언 그린(2026. 8. 25.)·블루(2026. 9. 30.) 인증</b><span>AI 서비스를 직접 개발·구현하는 역량 인증</span></div></div>
           <div class="cred"><div class="ic">🦺</div><div><b>상주시 토목직 10년 차 · 현직 공무원</b><span>소규모 공사 설계·감독, 용역 설계 검토 — 시공부터 하자 보수까지</span></div></div>
           <div class="cred"><div class="ic">🛠️</div><div><b>설계 자동화 「토목AX」 직접 개발</b><span>측량값 한 번 넣으면 도면·수량산출서·내역서까지 · 올해 실제 설계 업무에 적용</span></div></div>
-          <div class="cred"><div class="ic">🎤</div><div><b>국가인공지능전략위원회 × 공공AX네트워크 언컨퍼런스 발표(12. 18. 예정)</b><span>78개 주제 가운데 9위로 뽑힘</span></div></div>
         </div>
         <a class="qlink" href="#qna">💬 강의 듣고 궁금한 점은 질문판에 남겨 주세요 →</a>
       </div>
+    </div>
+
+    <div class="sublabel">2026 공공AX 언컨퍼런스 최우수상</div>
+    <div class="award">
+      <img src="img/award.jpg" alt="언컨퍼런스 최우수상 감사장을 받는 모습" loading="lazy">
+      <div class="cap"><b>2026. 12. 18. 서울 · 최우수상</b><span class="t">발표 「공사감독이 왜 삽을 들고, 어쩌다 AI로 설계 프로그램까지 만들었을까?」</span><span>국가인공지능전략위원회 × 공공AX네트워크 언컨퍼런스 · 78개 주제 가운데 9위로 발표에 뽑힘</span><span>“공공 현장의 귀중한 AI 전환 경험을 발표하여 최우수상에 선정” — 공공AX네트워크 감사장</span></div>
     </div>
 
     <div class="sublabel">AI 챔피언 · 토목AX 언론보도</div>
@@ -525,6 +538,7 @@ footer b{color:#e2e8f0}
     </div>
     <div class="tpanel on" id="t1">
       <div class="tl next"><time>2026. — 지금</time><b>공공 AI챔피언 네트워크 운영</b><span>AI 챔피언 공무원 77명 · 격주 회의, 온라인 모임 두 번</span></div>
+      <div class="tl"><time>2026. 12. 18.</time><b>2026 공공AX 언컨퍼런스 최우수상</b><span>공공AX네트워크 감사장 · 시상 국가인공지능전략위원회 공공AX분과장</span></div>
       <div class="tl"><time>2026.</time><b>토목AX 개발 — 소규모 공사 설계 자동화</b><span>직접 만들어 올해 실제 설계 업무에 적용 · 2026 공공 AI 대전환 챌린지 출품</span></div>
       <div class="tl"><time>2022. 10.</time><b>상주시 2022년 상반기 적극행정 우수공무원</b><span>화동면 근무 때 · 시청 정례조회에서 시상 · <a href="https://www.idaegu.co.kr/news/articleView.html?idxno=396991" target="_blank" rel="noopener">대구신문 등 보도 ↗</a></span></div>
       <div class="tl"><time>2017. 1. — 지금</time><b>경상북도 상주시 토목직 공무원 · 10년 차</b><span>소규모 공사 설계·감독, 용역 설계 검토 · 지금은 화서면행정복지센터</span></div>
@@ -536,7 +550,7 @@ footer b{color:#e2e8f0}
       <div class="tl"><time>2026</time><b>토목AX(소규모 공사 설계 자동화) 개발</b><span>올해 실제 설계 업무에 적용 · 2026 공공 AI 대전환 챌린지 출품</span></div>
     </div>
     <div class="tpanel" id="t3">
-      <div class="tl next"><time>2026. 12. 18. (예정)</time><b>국가인공지능전략위원회 × 공공AX네트워크 언컨퍼런스 발표</b><span>78개 주제 가운데 9위로 뽑힘</span></div>
+      <div class="tl"><time>2026. 12. 18.</time><b>국가인공지능전략위원회 × 공공AX네트워크 언컨퍼런스 발표 · 최우수상</b><span>「공사감독이 왜 삽을 들고, 어쩌다 AI로 설계 프로그램까지 만들었을까?」 · 78개 주제 가운데 9위로 발표에 뽑힘</span></div>
       <div class="tl"><time>2026. 12. 14.</time><b>상주공업고등학교 특강</b><span>모교 후배들과 나누는 진로 이야기</span></div>
       <div class="tl"><time>2026. 12. 9.</time><b>경상북도인재개발원 「토목행정실무」 과정</b><span>토목AX로 시작하는 행정업무 혁신</span></div>
       <div class="tl"><time>2026. 11. 24.</time><b>상주시 확대간부회의 AI 특강 (1시간)</b><span>「AI, 상주의 이상을 현실로」 · 본청 실·과·소장, 읍·면·동장 등 간부 공무원 68명 대상</span></div>
