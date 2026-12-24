@@ -97,6 +97,8 @@ nav a.cta:hover{background:var(--amber2)}
 .talk .cap span{display:block;margin-top:6px}
 .talk .cap .t{color:#e2e8f0;font-size:15.5px;font-weight:600}
 .talk .cap .btn{margin-top:14px}
+.talk.main{grid-template-columns:minmax(0,1fr);border-color:rgba(245,197,24,.45);margin-bottom:28px}
+.talk.main .cap b{font-size:22px}
 .award{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--navy2);border:1px solid var(--line-d);border-radius:16px;overflow:hidden;align-items:center}
 .award img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .award .cap{padding:20px 24px;font-size:14px;color:#94a3b8;line-height:1.65}
@@ -271,7 +273,7 @@ footer b{color:#e2e8f0}
   .hero-grid{grid-template-columns:1fr}
   .pcard{max-width:340px}
   .hpress{grid-template-columns:1fr 1fr}
-  .award,.talk{grid-template-columns:1fr}
+  .award,.talk{grid-template-columns:1fr}.talk.main .cap b{font-size:18px}
   .hstats{grid-template-columns:repeat(2,1fr)}
   .courses,.cases,.shots,.why,.ptopics,.qna,.net{grid-template-columns:1fr}
   .story{grid-template-columns:1fr}
@@ -421,6 +423,11 @@ footer b{color:#e2e8f0}
       </div>
     </div>
 
+    <div class="sublabel" id="video">토목AX 대표 영상 · 1분 30초</div>
+    <div class="talk main">
+      <iframe src="https://www.youtube-nocookie.com/embed/eTft3pej7DY?rel=0" title="현장에서 말로 지시하면 도면이 된다 | 토목AX 1분 30초" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="cap"><b>현장에서 말로 지시하면 도면이 된다</b><span class="t">말한다, 그려진다, 계산된다. 그리고 확정은 사람이 합니다.</span><span>현장에서 숫자를 부르면 도면이 되고 수량이 나옵니다. 2026. 12. 24. 오전 9시 44분에 첫 측량, 10시 58분에 설계도서 32쪽 검토본이 나왔습니다. 영상 속 3D는 이해를 돕는 연출입니다.</span><a class="btn ghost" href="https://youtu.be/eTft3pej7DY" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></div>
+    </div>
     <div class="sublabel" id="talk">2026 공공AX 언컨퍼런스 최우수상 · 발표 영상</div>
     <div class="talk">
       <iframe src="https://www.youtube-nocookie.com/embed/nYagdRSNSNo?rel=0" title="2026 공공AX 언컨퍼런스 최우수상 발표 · 이수현" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -516,6 +523,16 @@ footer b{color:#e2e8f0}
     </div>
     <p class="foot">대상: 총공사비 3천만 원 이하 소규모 공사 7종 · 기계 시간은 확정 사례 5건으로 잰 값(2026. 10. 25.) · 자동 검사 수는 2026. 11. 10. 기준 · 안정검토와 수리계산은 아직 참고용이며, 판단은 사람이 합니다.</p>
     <div class="tool">
+      <a href="calc/"><img src="calc/og.png" alt="토목AX 공정별 공사비 계산기 — 공정과 길이만 넣으면 대략 공사비가 나와요" loading="lazy"></a>
+      <div>
+        <div class="kick">휴대폰으로 바로 · 2026. 12.</div>
+        <b><span class="ic">🧮</span>공정별 공사비 계산기 (상주시 기준)</b>
+        <p>공정을 고르고 길이를 넣으면 대략 공사비가 나옵니다. 콘크리트·아스콘 포장, 수로관·흄관, 식생블럭·옹벽 같은 소규모 토목공사 공정을 담았고, 소운반 거리도 고를 수 있습니다.</p>
+        <p><a href="calc/" style="color:var(--green);font-weight:700">계산기 열기 →</a></p>
+        <small>설치·로그인 없이 열림 · 단가 2026. 12. 22. 확인 · 개략 산출용이며 시청 공식 단가가 아닙니다</small>
+      </div>
+    </div>
+    <div class="tool">
       <img src="img/guide.jpg" alt="상주시 업무길잡이 첫 화면 — 업무나 공문 제목을 적는 검색창">
       <div>
         <div class="kick">설계 밖에서도 · 2026. 12.</div>
@@ -531,6 +548,16 @@ footer b{color:#e2e8f0}
         <b><span class="ic">🍊</span>2027 상주곶감축제 홍보영상</b>
         <p>「호랑이도 반한 상주 곶감」 — 우는 아이도 뚝 그치게 한 호랑이와 곶감 옛이야기로 고향 축제를 알리는 홍보영상을 AI로 직접 만들었습니다.</p>
         <small>3분 9초 · 유튜브 「삽질말고 AI」 채널 · <a href="https://youtu.be/YbxsQSGrvMo" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></small>
+      </div>
+    </div>
+    <div class="tool">
+      <a href="room/"><img src="room/img/m2.jpg" alt="AI로 만든 3D 방 — 초록 벽과 소파, 화분을 놓아 본 화면" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"></a>
+      <div>
+        <div class="kick">일 밖에서도 · 2026. 12.</div>
+        <b><span class="ic">🛋️</span>AI 거실 꾸미기</b>
+        <p>줄자로 잰 치수 메모 한 장으로 방을 3D로 만들고, 사고 싶은 가구를 실제 크기로 놓아 보는 방법입니다. AI에게 그대로 붙여 넣을 글 네 개를 담아, 코딩을 몰라도 따라 할 수 있습니다.</p>
+        <p><a href="room/" style="color:var(--green);font-weight:700">만드는 방법 보기 →</a></p>
+        <small>그림은 지어낸 치수의 방으로 시험한 화면입니다</small>
       </div>
     </div>
     <div class="story">
@@ -589,6 +616,8 @@ footer b{color:#e2e8f0}
           <p style="margin:8px 0 0;color:var(--ink2);font-size:15px;line-height:1.65">들인 돈은 장비·구독료 합쳐 <b>$18,000 넘게</b>(2026. 11. 기록). 업무망과는 이어져 있지 않고, 업무 자료는 넣지 않습니다.</p></div>
       </div>
       <p style="margin:0 0 20px;color:var(--ink2);font-size:15px;line-height:1.6">코딩은 배운 적이 없습니다. 2026. 9. 11. 첫 저장부터 <b>바이브코딩</b>(만들고 싶은 것을 말로 설명하면 AI가 코드를 짜고, 사람은 확인하고 고치는 방식)으로 만들어 왔습니다.</p>
+      <div class="tl"><time>2026. 12. 24.</time><b>AI 거실 꾸미기</b><span>치수 메모 한 장으로 방을 3D로 만들고 가구를 놓아 보는 방법 · <a href="room/">만드는 방법 보기 →</a></span></div>
+      <div class="tl"><time>2026. 12. 22.</time><b>공정별 공사비 계산기(상주시 기준)</b><span>공정과 길이만 넣으면 대략 공사비가 나오는 휴대폰 계산기 · 개략 산출용 · <a href="calc/">계산기 열기 →</a></span></div>
       <div class="tl"><time>2026. 12.</time><b>2027 상주곶감축제 홍보영상(3분 9초)</b><span>호랑이와 곶감 옛이야기로 만든 고향 축제 홍보영상 · AI로 제작 · <a href="https://youtu.be/YbxsQSGrvMo" target="_blank" rel="noopener">영상 보기 ↗</a></span></div>
       <div class="tl"><time>2026. 12.</time><b>axhyeon.com · 질문판</b><span>지금 보시는 이 사이트와, 구글 시트로 돌아가는 질의응답판</span></div>
       <div class="tl"><time>2026. 11. 17.</time><b>휴대폰 발표 리모컨</b><span>강의장에 리모컨이 없어서, 강의 전 36분 만에 휴대폰을 맥북 리모컨으로</span></div>
