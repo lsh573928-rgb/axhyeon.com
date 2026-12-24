@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>내 방 3D로 꾸미기</title>
+<meta name="claude:search" content="처음 하는 사람을 위한 안내. 치수를 적은 메모를 AI 클로드에게 보내 내 방을 3D로 만들고, 가구와 분위기를 바꿔 보는 순서와 복사해서 쓰는 지시문 네 개가 있다. 빨간 펜 메모와 3D 방 그림이 나오는 휴대폰용 한 장짜리 방 꾸미기, 셀프 인테리어 설명서.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Gothic+A1:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17130f);--ink:light-dark(#1b1613,#f6efe6);--sub:light-dark(#5f564f,#b9aca0);--pen:light-dark(#d3114c,#ff5c88);--paper:light-dark(#f7f2ea,#241d17);--line:light-dark(#e2d8ca,#3d3229);--btn:light-dark(#1b1613,#f6efe6);--btnink:light-dark(#fff,#17130f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.in{max-width:680px;margin:0 auto;padding:0 18px}
+h1{font-size:clamp(34px,9.4vw,50px);line-height:1.14;letter-spacing:-.03em;font-weight:800;margin:0 0 14px;text-wrap:balance}
+h2{font-size:26px;line-height:1.25;letter-spacing:-.02em;font-weight:800;margin:0 0 10px;text-wrap:balance}
+p{margin:0 0 14px}
+b{font-weight:800}
+img{display:block;width:100%;height:auto}
+header{padding:34px 0 0}
+.hero{position:relative;margin-top:24px}
+.hero svg{position:absolute;left:max(14px,calc(50% - 330px));top:14px;width:min(41%,250px);filter:drop-shadow(0 6px 14px rgba(0,0,0,.35));transform:rotate(-3deg)}
+.hero img{height:min(112vw,560px);object-fit:cover;object-position:50% 78%}
+.memo{fill:none;stroke:#d3114c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.memo text,.hand{font-family:Gaegu,"Apple SD Gothic Neo",sans-serif;font-weight:700}
+.memo text{fill:#d3114c;stroke:none;font-size:30px;text-anchor:middle}
+section{padding:44px 0 0}
+.paper{background:var(--paper);margin-top:44px;padding:36px 0}
+ul{margin:0;padding:0;list-style:none}
+li{padding:13px 0;border-top:1px solid var(--line)}
+li b{display:block}
+.no{color:var(--pen);font-size:30px;line-height:1;display:block;margin-bottom:6px}
+.box{border:2px solid var(--ink);border-radius:14px;margin:16px 0;overflow:hidden;background:var(--bg)}
+pre{margin:0;padding:16px 16px 6px;font:16px/1.7 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;white-space:pre-wrap}
+button{display:block;width:calc(100% - 20px);margin:10px;min-height:50px;border:0;border-radius:9px;background:var(--btn);color:var(--btnink);font:800 17px/1.2 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;cursor:pointer}
+button.ok{background:var(--pen);color:light-dark(#fff,#17130f)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+figure{margin:18px 0 0}
+figure img{border-radius:12px}
+figcaption{font-size:15px;color:var(--sub);margin-top:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.four div{position:relative}
+.four span{position:absolute;left:8px;bottom:8px;background:#1b1613;color:#fff;font-weight:800;font-size:15px;line-height:1;padding:8px 10px;border-radius:7px}
+.say pre{padding-bottom:16px}
+.say .box{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-width:1px;border-color:var(--line);margin:0 0 8px}
+.say button{width:auto;padding:0 16px;margin:8px}
+footer{padding:40px 0 56px;font-size:15px;color:var(--sub)}
+footer a{color:var(--ink);font-weight:800;display:inline-block;padding:10px 0;font-size:18px}
+</style>
+</head>
+<body>
+<header>
+<div class="in">
+<h1>메모 한 장으로 내 방을 3D로 만들기</h1>
+<p>AI(클로드)에게 방 치수를 보내고, 아래 글 네 개를 차례로 붙여 넣으면 돼요. 코딩은 몰라도 괜찮아요.</p>
+</div>
+<div class="hero">
+<img src="img/hero.jpg" width="1000" height="1200" alt="예시 방에 재즈풍 분위기를 입힌 3D 화면. 주황 소파와 책장, 노란 조명이 있다">
+<svg viewBox="0 0 260 330" role="img" aria-label="손으로 그린 치수 메모. 가로 3.6m, 세로 4.4m, 천장 2.3m"><rect width="260" height="330" fill="#fffdf8"/><g class="memo" fill="none" stroke="#d3114c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M58 62 L57 262 M57 262 L74 263 M118 261 L205 263 M205 263 L206 61 M206 61 L176 62 M88 62 L58 62"/><path d="M88 57 L176 56 M88 67 L176 67" stroke-width="3"/><path d="M75 262 L76 219 C98 220 116 238 118 260" stroke-width="2.5"/><text fill="#d3114c" stroke="none" text-anchor="middle" font-size="30" x="132" y="42">3.6m</text><text fill="#d3114c" stroke="none" text-anchor="middle" font-size="30" x="30" y="170" transform="rotate(-90 30 163)">4.4m</text><text fill="#d3114c" stroke="none" text-anchor="middle" font-size="30" x="132" y="140">거실</text><text fill="#d3114c" stroke="none" text-anchor="middle" font-size="30" x="132" y="176" style="font-size:25px">천장 2.3m</text><text fill="#d3114c" stroke="none" text-anchor="middle" font-size="30" x="100" y="296" style="font-size:25px">문 0.9</text></g></svg>
+</div>
+</header>
+
+<div class="in">
+<section>
+<h2>준비할 것 세 가지</h2>
+<ul>
+<li><b>줄자로 잰 메모</b>벽 길이, 천장 높이, 문과 창문의 폭과 높이, 문이 벽 끝에서 떨어진 거리. 종이에 네모를 그리고 적어서 사진으로 찍으면 돼요.</li>
+<li><b>방 사진 두세 장</b>없어도 돼요. 있으면 마주 보는 구석에서 한 장씩 찍어 주세요. 동영상은 말고 사진으로 준비해 주세요.</li>
+<li><b>클로드 앱</b>무료 요금제로 시작할 수 있어요. 무료는 쓸 수 있는 양이 5시간과 일주일 단위로 정해져 있어서, 중간에 멈추면 기다렸다가 이어서 하면 돼요.</li>
+</ul>
+</section>
+
+<section>
+<span class="no hand">첫 번째</span>
+<h2>메모를 보내고, 맞게 읽었는지 확인해요</h2>
+<p>메모 사진을 붙이고 이 글을 보내세요. 바로 만들게 하면 잘못 읽은 치수로 방이 지어져요.</p>
+<div class="box"><pre id="p1">우리 집 방을 3D로 만들고 싶어. 치수를 적은 메모를 보낼게. 방 사진도 있으면 같이 봐 줘.
+아직 만들지 말고, 네가 이해한 방을 먼저 글로 정리해 줘.
+1. 벽마다 길이, 천장 높이
+2. 문과 창문이 어느 벽 어디쯤에 있고 크기가 얼마인지
+3. 치수끼리 안 맞는 곳
+4. 안 적혀 있어서 네가 짐작해야 하는 것
+왼쪽, 오른쪽은 방 안에서 창문을 바라볼 때 기준이야.
+모르는 건 지어내지 말고 물어봐 줘.</pre><button type="button" data-c="p1">복사하기</button></div>
+<p>클로드가 되묻는 것에 아는 만큼 답해 주세요. 모르는 건 "모름"이라고 하면 돼요.</p>
+</section>
+
+<section>
+<span class="no hand">두 번째</span>
+<h2>가구 없는 빈 방을 만들어요</h2>
+<div class="box"><pre id="p2">좋아. 내가 답하지 않은 건 보통 아파트 기준으로 하고, 네가 짐작한 값은 따로 적어 줘.
+이제 가구 없는 빈 방을 3D로 만들어 줘. 휴대폰에서 바로 열어 볼 수 있게 아티팩트(웹페이지) 하나로 해 줘.
+- 벽, 문, 창문은 내가 준 치수 그대로
+- 한 손가락으로 돌려 보고, 두 손가락으로 확대
+- "밖에서 보기", "위에서 보기", "눈높이에서 보기" 버튼 (눈높이는 바닥에서 1.6m)
+- 밖에서 볼 때 앞을 가리는 벽은 안 보이게
+- 벽 길이와 천장 높이를 화면에 m로 표시
+- "낮", "저녁" 버튼
+버튼 글씨는 한글로 크게 해 줘.</pre><button type="button" data-c="p2">복사하기</button></div>
+<p>대화에 나온 결과를 누르면 방이 열려요. 창문과 문이 진짜 우리 집과 같은 쪽에 있는지 여기서 꼭 보세요.</p>
+<figure><img src="img/empty.jpg" width="720" height="630" loading="lazy" alt="벽과 창문, 바닥만 있는 빈 3D 방"><figcaption>지어낸 치수(3.6m × 4.4m)로 해 본 결과예요.</figcaption></figure>
+</section>
+
+<section>
+<span class="no hand">세 번째</span>
+<h2>사고 싶은 가구를 실제 크기로 놓아요</h2>
+<p>위쪽 네 줄을 내가 고른 가구로 바꿔 주세요. 판매 페이지마다 크기를 적는 순서가 달라서, 가로와 깊이가 바뀌지 않았는지 보세요.</p>
+<div class="box"><pre id="p3">이 방에 가구를 놓아 보고 싶어. 크기는 판매 페이지에 적힌 cm 그대로야.
+- 소파: 가로 180, 깊이 85, 높이 80, 회색, 왼쪽 벽에 붙이기
+- 책장: 가로 80, 깊이 30, 높이 200, 나무색, 오른쪽 벽에 붙이기
+- 러그: 가로 160, 세로 230, 베이지색, 가운데
+- 스탠드 조명: 지름 40, 높이 150, 소파 옆
+
+그리고 이런 기능을 넣어 줘.
+- 가구를 손가락으로 끌어서 옮기기, 90도 돌리기 버튼, 지우기 버튼
+- 벽이나 다른 가구와 겹치면 빨간색으로 알려 주기 (러그는 겹쳐도 괜찮아)
+- 가구를 누르면 네 벽까지 몇 cm 남는지 보여 주기
+- 이름과 가로, 깊이, 높이를 적으면 새 가구가 생기는 칸
+- 조명은 저녁에 켜지게
+방 치수는 바꾸지 말고, 있던 기능도 그대로 둬.</pre><button type="button" data-c="p3">복사하기</button></div>
+<figure><img src="img/overlap.jpg" width="900" height="1000" loading="lazy" alt="위에서 본 방. 소파와 책장이 겹쳐 빨간색으로 보인다"><figcaption>소파를 돌렸더니 책장과 겹쳐서 빨갛게 바뀌었어요.</figcaption></figure>
+</section>
+
+<section>
+<span class="no hand">네 번째</span>
+<h2>방은 그대로, 분위기만 바꿔요</h2>
+<div class="box"><pre id="p4">이제 같은 방, 같은 자리에서 분위기만 바꿔 보고 싶어. 버튼 네 개를 만들어 줘.
+1. 재즈풍: 주황 소파, 짙은 나무색, 노란 조명, 책이 있는 느낌
+2. 힙하게: 검정 가구, 흑백 체크 러그, 보라색과 분홍색 조명
+3. 초록 숲: 초록 벽, 큰 화분, 라탄 느낌, 햇빛
+4. 하얀 방: 벽과 가구 모두 흰색, 밝고 단순하게
+벽 색, 조명 색, 가구 색과 소품만 바꾸고, 방 치수와 가구 크기, 자리는 그대로 둬.</pre><button type="button" data-c="p4">복사하기</button></div>
+<figure><div class="four">
+<div><img src="img/m0.jpg" width="720" height="630" loading="lazy" alt="재즈풍 방"><span>재즈풍</span></div>
+<div><img src="img/m1.jpg" width="720" height="630" loading="lazy" alt="보라색과 분홍색 조명의 방"><span>힙하게</span></div>
+<div><img src="img/m2.jpg" width="720" height="630" loading="lazy" alt="초록 벽과 화분이 있는 방"><span>초록 숲</span></div>
+<div><img src="img/m3.jpg" width="720" height="630" loading="lazy" alt="하얀 방"><span>하얀 방</span></div>
+</div><figcaption>이 페이지의 3D 그림은 모두 위의 글 네 개로 나온 화면이에요.</figcaption></figure>
+</section>
+</div>
+
+<div class="paper"><div class="in">
+<h2>릴스처럼 진짜 사진 같지는 않아요</h2>
+<p>이 방법으로는 위 그림처럼 게임 화면 같은 3D가 나와요. 가구도 크기는 맞지만 모양은 단순해요.</p>
+<p style="margin:0">릴스는 클로드가 Blender라는 3D 프로그램으로 그림을 한 장씩 따로 그리고, 영상 편집까지 한 거예요. 가구가 들어가는지, 어떤 색이 어울리는지 보는 데는 이 방법으로 충분해요.</p>
+</div></div>
+
+<div class="in">
+<section style="padding-top:44px">
+<h2>고치고 싶을 때는 하나씩 말해요</h2>
+<p>미리 세 번 시험해 봤는데 한 번은 버튼을 누르면 방이 까맣게 변했어요. 까맣게 변한다고만 했을 때는 못 고쳤고, 무엇을 누르면 다시 보이는지까지 말하니 고쳐졌어요.</p>
+<div class="say">
+<div class="box"><pre id="s1">문 높이는 2.0m야. 그것만 고치고 나머지는 그대로 둬.</pre><button type="button" data-c="s1">복사</button></div>
+<div class="box"><pre id="s2">창문이 반대쪽 벽에 있어. 방 안에서 문을 등지고 서면 정면에 보여야 해.</pre><button type="button" data-c="s2">복사</button></div>
+<div class="box"><pre id="s3">가구 넣기를 누르면 방이 전부 까맣게 변하고, 낮을 누르면 다시 보여. 왜 그런지 찾아서 고치고, 나머지는 그대로 둬.</pre><button type="button" data-c="s3">복사</button></div>
+</div>
+</section>
+
+<section>
+<h2>자주 막히는 곳</h2>
+<ul>
+<li><b>3D 화면이 아니라 글만 나와요</b>"아티팩트로 만들어 줘"라고 다시 말해 보세요. 그래도 안 되면 클로드 설정의 Capabilities에서 Create and edit files가 켜져 있는지 보세요.</li>
+<li><b>다시 여니 가구가 처음 자리로 돌아갔어요</b>옮긴 자리는 저장되지 않을 수 있어요. 마음에 드는 배치는 화면을 캡처해 두세요.</li>
+<li><b>방이 실제보다 넓거나 좁아 보여요</b>메모 숫자부터 다시 보세요. 저도 메모와 사진이 안 맞아 보이는 벽이 있었어요.</li>
+<li><b>이대로 사도 되나요?</b>주문하기 전에 놓을 자리와 현관문, 엘리베이터를 줄자로 한 번 더 재세요.</li>
+</ul>
+</section>
+
+<section>
+<h2>사진을 보내기 전에</h2>
+<p>얼굴, 우편물, 주소가 찍힌 곳은 가리고 보내세요. 내 대화가 AI 학습에 쓰이는 게 싫으면 클로드 설정의 Privacy에서 Help Improve our AI models를 끄면 돼요.</p>
+</section>
+
+<footer>
+<a href="https://axhyeon.com">토목AX · axhyeon.com</a>
+<p style="margin:0">요금제와 설정 이름은 2026년 12월 24일에 클로드 공식 안내에서 확인했어요. 설정 이름은 앱 언어에 따라 다르게 보일 수 있어요. 그림은 지어낸 방으로 미리 시험한 결과라서, 요금제와 모델에 따라 모양이 다를 수 있어요.</p>
+</footer>
+</div>
+<script>
+{
+  const pick = el => { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  document.querySelectorAll('button[data-c]').forEach(b => {
+    const label = b.textContent;
+    b.addEventListener('click', async () => {
+      const el = document.getElementById(b.dataset.c);
+      let ok = false;
+      try { await navigator.clipboard.writeText(el.textContent); ok = true; }
+      catch { pick(el); try { ok = document.execCommand('copy'); } catch {} }
+      if (ok) getSelection().removeAllRanges();
+      b.textContent = ok ? '복사했어요' : '글을 길게 눌러 복사해 주세요';
+      b.classList.toggle('ok', ok);
+      setTimeout(() => { b.textContent = label; b.classList.remove('ok'); }, 2200);
+    });
+  });
+}
+</script>
+</body>
+</html>
